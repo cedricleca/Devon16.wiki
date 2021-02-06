@@ -1,6 +1,5 @@
 Welcome to the Devon16 wiki!
 
-### General architecture
 * Designed for entertainment / education purposes.
 * Devon 16/32bits CPU [with on-chip floating point operations, or not].
 * 16.111616MHz main clock.
