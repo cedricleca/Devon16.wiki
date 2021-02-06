@@ -1,7 +1,7 @@
 Welcome to the Devon16 wiki!
 
 * Designed for entertainment / education purposes.
-* Devon 16/32bits CPU [with on-chip floating point operations, or not].
+* Devon 16/32bits CPU
 * 16.111616MHz main clock.
 * 16 bits Data bus, 20 bits address bus (1MWord).
 * Up to 128KW cartridge.
