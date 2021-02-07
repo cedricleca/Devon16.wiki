@@ -1,4 +1,6 @@
 # Overview
+![image1](https://user-images.githubusercontent.com/54026963/107151769-a9b83580-6964-11eb-9f83-9bf0d68a1ce1.jpg) 
+
 2 JKev sound chips (1 Left, 1 Right) called JKev_L and JKev_R. 
 
 JKev produces 2 channels of synth sound.
