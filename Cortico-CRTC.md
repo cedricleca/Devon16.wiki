@@ -30,3 +30,29 @@ So the maximum theoric display space is 416x242.
 In lo-res, each pack is a 32 cycles time slot during which pixels data must be streamed from the GFXRAM, shifted and combined to the BPL buffers. Each cycle, the BPL buffers are shifted and the leftmost bits are combined to form the clut index. The CLUT entry for the next pixel is retrieved and output to the RGB DACs.
 
 [Hi-Res] 52 Packs (each 16 cycles) ???
+
+# General Control Registers
+* ControlRegister,
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>8</th>
+  </tr>
+  <tr>
+    <td>VBL</td>
+    <td>HBL</td>
+    <td>OverlayBPL4Fill</td>
+    <td>OverlayMode</td>
+    <td>BPLEnable</td>
+  </tr>
+</table> 
+
+> * BPLEnable : controls activation of each individual bitplane.
+> * OverlayMode : 0=Overlay Mode A, 1=Overlay Mode B.
+> * OverlayBPL4Fill : in Overlay Mode B, this bit is used to fill the bit 0 of the OverlayCLUTIndex, allowing selection of even or odd CLUT entries.
+> * HBL : Current HBL State (ReadOnly).
+> * VBL : Current VBL State (ReadOnly)
+
