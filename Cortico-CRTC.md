@@ -56,3 +56,16 @@ In lo-res, each pack is a 32 cycles time slot during which pixels data must be s
 > * HBL : Current HBL State (ReadOnly).
 > * VBL : Current VBL State (ReadOnly)
 
+* **H**, current horizontal coord. Reset during HBL. Increment every 2 cycles (lo-res).
+* **V**, current vertical coord. Reset during VBL. Increment every 1024 cycles.
+* **INT_H**, **INT_V** Coord at which the GFXPos interrupt is triggered on the CPU.
+
+# Per bitplane Control Registers
+* **VStart**, Raster index where the pixel streaming starts. Prior rasters output CLUT[0] each cycle.
+* **VEnd**, Raster index where the pixel streaming stops. Subsequent rasters output CLUT[0] each cycle.
+* **HStart**, Index of the Pack where the pixel streaming starts. Prior signal output CLUT[0] each cycle.
+* **HEnd**, index of the Pack where the pixel streaming stops. Subsequent signal output CLUT[0] each cycle.
+* **BaseAdd**, Address loaded into CurAdd at the end of the VBlank.
+* **CurAdd**, Address of the Word data for the current pack.
+* **Stride**, added to CurAdd at the start of the HBlank.
+* **Shift**, amount of right shifting.
