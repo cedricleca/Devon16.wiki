@@ -704,7 +704,62 @@ REG, XREG, REG+, -REG
 </table> 
 
 
-
 ## spare 0 (opcode=8b) instructions
 
+### HALT, RESET, RTS, RTE, NOP, CHKX
+
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+  </tr>
+</table> 
+
+
 # Vector Table, interruptions, exception
+
+0 ResetPC
+1 ResetStack
+2 BusError
+3 BadInstruction
+4 DivideByZero 
+
+0xf ExternalInterrupt0
+0x10 ExternalInterrupt1
+0x11 ExternalInterrupt2
+0x12 ExternalInterrupt3
+0x13 ExternalInterrupt4
+0x14 ExternalInterrupt5
+0x15 ExternalInterrupt6
+0x16 ExternalInterrupt7 
+
+0x1f Trap0
+0x20 Trap1
+0x21 Trap2
+0x22 Trap3
+0x23 Trap4
+0x24 Trap5
+0x25 Trap6
+0x26 Trap7
+0x27 Trap8
+0x28 Trap9
+0x29 Trapa
+0x2a Trapb
+0x2b Trapc
+0x2c Trapd
+0x2d Trape
+0x2e Trapf
