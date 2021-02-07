@@ -464,6 +464,247 @@ XREG, REG+, -REG
 
 ## spare 8 (opcode=3b) instructions
 
+### EXT
+
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>0</th>
+    <th>0</th>
+    <th>0</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+  </tr>
+</table> 
+
+* M = Mode: EXT4,  EXT8,  EXT16,  EXT20
+
+### SWP
+
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>LS</th>
+    <th>WHS</th>
+    <th>WLS</th>
+    <th>0</th>
+    <th>0</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+  </tr>
+</table> 
+
+* LS = Long Swap: swap Hi-Word and Lo-Word
+* WHS = Hi-Word Swap: Swap the 2 bytes in the Hi-Word  
+* WLS = Lo-Word Swap: Swap the 2 bytes in the Lo-Word
+
+### TRAP
+
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+Trigs a TRAP exception.
+
+### NOT
+
+XEA20.W, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+REG, XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>1</th>
+  </tr>
+</table> 
+
+### NEG
+
+XEA20.W, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+REG, XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>1</th>
+  </tr>
+</table> 
+
+### INTMASK
+
+XEA20.W, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>I0</th>
+    <th>I1</th>
+    <th>I2</th>
+    <th>I3</th>
+    <th>I4</th>
+    <th>I5</th>
+    <th>I6</th>
+    <th>I7</th>
+  </tr>
+</table> 
+
+### VBASE
+
+XEA20.W, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+REG, XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>0</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>1</th>
+  </tr>
+</table> 
+
+
+
 ## spare 0 (opcode=8b) instructions
 
 # Vector Table, interruptions, exception
