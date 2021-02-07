@@ -144,4 +144,63 @@ ITOF, FTOI, FOP instructions documented there are not supported in the current v
 </table> 
 
 # Instruction set
+## spare 11 (opcode=5b) instructions
+### ADD, MUL, SUB, DIV, MOD
+
+IM4, IM20, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>DIR</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+REG, XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>DIR</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>1</th>
+  </tr>
+</table> 
+
+* OPC = opcode
+* DIR = direction (0 = To register, 1 = From register)
+* REG = register
+* AM = Addressing mode
+* OP = operand
+* 32bits operations only.
+
+
+## spare 8 (opcode=3b) instructions
+
+## spare 0 (opcode=8b) instructions
+
 # Vector Table, interruptions, exception
