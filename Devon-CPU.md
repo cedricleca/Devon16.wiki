@@ -26,7 +26,7 @@ ITOF, FTOI, FOP instructions documented there are not supported in the current v
 # Registers
  <table style="width:100%">
   <tr>
-    <th>Register (32 bits)</th>
+    <th>General Register (32 bits)</th>
     <th>Stored Register (32 bits) (SSLOAD/SSAVE/SSWAP)</th>
   </tr>
   <tr>
@@ -60,6 +60,28 @@ ITOF, FTOI, FOP instructions documented there are not supported in the current v
   <tr>
     <td>R7 Stack pointer Stack pointer (JSR/BSR, RTS, RTE)</td>
     <td>S7</td>
+  </tr>
+</table> 
+ <table style="width:100%">
+  <tr>
+    <th>Control Register</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>PC</td>
+    <td>Program counter</td>
+  </tr>
+  <tr>
+    <td>SR</td>
+    <td>State register (N = Strictly negative, Z = Zero, Halt = Halt/Run)</td>
+  </tr>
+  <tr>
+    <td>INTMASK</td>
+    <td>Interrpution mask</td>
+  </tr>
+  <tr>
+    <td>VBASE</td>
+    <td>Address of the Vector Table</td>
   </tr>
 </table> 
 
