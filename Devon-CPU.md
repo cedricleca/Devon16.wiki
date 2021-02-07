@@ -133,13 +133,13 @@ ITOF, FTOI, FOP instructions documented there are not supported in the current v
     <td>XEA20.W</td>
     <td>Absolute Memory Address. Word</td>
     <td>$n</td>
-    <td>n [-512k..+512k-1], 2 words instrustion, 1 word operand</td>
+    <td>n [-512k..+512k-1], 2 words instruction, 1 word operand</td>
   </tr>
   <tr>
     <td>XEA20.L</td>
     <td>Absolute Memory Address. Long Word (2 memory accesses)</td>
     <td>$n</td>
-    <td>n [-512k..+512k-1], 2 words instrustion, 2 word operand</td>
+    <td>n [-512k..+512k-1], 2 words instruction, 2 word operand</td>
   </tr>
 </table> 
 
@@ -731,35 +731,135 @@ REG, XREG, REG+, -REG
 
 
 # Vector Table, interruptions, exception
+The Vector table is by default located at address 0 (ROM). The VBASE instruction can be used to relocate the whole table to another address.
 
-0 ResetPC
-1 ResetStack
-2 BusError
-3 BadInstruction
-4 DivideByZero 
-
-0xf ExternalInterrupt0
-0x10 ExternalInterrupt1
-0x11 ExternalInterrupt2
-0x12 ExternalInterrupt3
-0x13 ExternalInterrupt4
-0x14 ExternalInterrupt5
-0x15 ExternalInterrupt6
-0x16 ExternalInterrupt7 
-
-0x1f Trap0
-0x20 Trap1
-0x21 Trap2
-0x22 Trap3
-0x23 Trap4
-0x24 Trap5
-0x25 Trap6
-0x26 Trap7
-0x27 Trap8
-0x28 Trap9
-0x29 Trapa
-0x2a Trapb
-0x2b Trapc
-0x2c Trapd
-0x2d Trape
-0x2e Trapf
+<table style="width:100%">
+  <tr>
+    <th>Address</th>
+    <th>Exception name</th>
+  </tr>
+  <tr>
+    <th>0</th>
+    <th>ResetPC</th>
+  </tr>
+  <tr>
+    <th>1</th>
+    <th>ResetStack</th>
+  </tr>
+  <tr>
+    <th>2</th>
+    <th>BusError</th>
+  </tr>
+  <tr>
+    <th>3</th>
+    <th>BadInstruction</th>
+  </tr>
+  <tr>
+    <th>4</th>
+    <th>DivideByZero</th>
+  </tr>
+  <tr>
+    <th>...</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>0xf</th> 
+    <th>ExternalInterrupt0</th>
+  </tr>
+  <tr>
+    <th>0x10</th>
+    <th>ExternalInterrupt1</th>
+  </tr>
+  <tr>
+    <th>0x11</th>
+    <th>ExternalInterrupt2</th>
+  </tr>
+  <tr>
+    <th>0x12</th> 
+    <th>ExternalInterrupt3</th>
+  </tr>
+  <tr>
+    <th>0x13</th>
+    <th>ExternalInterrupt4</th>
+  </tr>
+  <tr>
+    <th>0x14</th>
+    <th>ExternalInterrupt5</th>
+  </tr>
+  <tr>
+    <th>0x15</th>
+    <th>ExternalInterrupt6</th>
+  </tr>
+  <tr>
+    <th>0x16</th>
+    <th>ExternalInterrupt7</th>
+  </tr>
+  <tr>
+    <th>...</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>0x1f</th>
+    <th>Trap0</th>
+  </tr>
+  <tr>
+    <th>0x20</th>
+    <th>Trap1</th>
+  </tr>
+  <tr>
+    <th>0x21</th>
+    <th>Trap2</th>
+  </tr>
+  <tr>
+    <th>0x22</th>
+    <th>Trap3</th>
+  </tr>
+  <tr>
+    <th>0x23</th>
+    <th>Trap4</th>
+  </tr>
+  <tr>
+    <th>0x24</th>
+    <th>Trap5</th>
+  </tr>
+  <tr>
+    <th>0x25</th>
+    <th>Trap6</th>
+  </tr>
+  <tr>
+    <th>0x26</th>
+    <th>Trap7</th>
+  </tr>
+  <tr>
+    <th>0x27</th>
+    <th>Trap8</th>
+  </tr>
+  <tr>
+    <th>0x28</th>
+    <th>Trap9</th>
+  </tr>
+  <tr>
+    <th>0x29</th>
+    <th>Trapa</th>
+  </tr>
+  <tr>
+    <th>0x2a</th>
+    <th>Trapb</th>
+  </tr>
+  <tr>
+    <th>0x2b</th>
+    <th>Trapc</th>
+  </tr>
+  <tr>
+    <th>0x2c</th>
+    <th>Trapd</th>
+  </tr>
+  <tr>
+    <th>0x2d</th>
+    <th>Trape</th>
+  </tr>
+  <tr>
+    <th>0x2e</th>
+    <th>Trapf</th>
+  </tr>
+</table>
