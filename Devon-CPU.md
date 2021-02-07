@@ -198,6 +198,128 @@ REG, XREG, REG+, -REG
 * OP = operand
 * 32bits operations only.
 
+### MOV, XOR, OR, AND
+
+IM4, IM20, XEA20.W, XEA20.L
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>DIR</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+REG, XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>DIR</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>W/L</th>
+  </tr>
+</table> 
+
+* OPC = opcode
+* DIR = direction (0 = To register, 1 = From register)
+* REG = register
+* AM = Addressing mode
+* OP = operand
+* W/L = Length (0 = Word, 1 = Long)
+
+### MOVB
+
+XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>DIR</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>0</th>
+  </tr>
+</table> 
+
+* OPC = opcode
+* DIR = direction (0 = To register, 1 = From register)
+* REG = register
+* AM = Addressing mode
+* OP = operand 
+
+1 single byte is written to or from a register to the higher or lower 8bits of a word at a memory location.
+The Address in the indirection register has an extra bit to specify whether the Hi or Lo byte of the word is targeted:
+ <table style="width:100%">
+  <tr>
+    <th>20 bits</th>
+    <th>1 bit</th>
+  </tr>
+  <tr>
+    <td>Regular Word Address</td>
+    <td>Byte select (Lo/Hi)</td>
+  </tr>
+</table> 
+
+### SOP (SSAVE, SLOAD, SSWAP)
+
+XREG, REG+, -REG
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>M</th>
+    <th>R0</th>
+    <th>R1</th>
+    <th>R2</th>
+    <th>R3</th>
+    <th>R4</th>
+    <th>R5</th>
+    <th>R6</th>
+    <th>R7</th>
+  </tr>
+</table> 
+
+* M = Mode : SSAVE, SLOAD, SSWAP
+* Stores, restores, swaps between Sn & Rn registers.
 
 ## spare 8 (opcode=3b) instructions
 
