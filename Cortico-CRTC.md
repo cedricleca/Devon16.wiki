@@ -9,8 +9,8 @@ In mode A, bitplanes 0 to 3 (Background) give access to CLUT[0..15] and bitplane
 ## Overlay Mode B
 In mode B, bitplanes 0 to 4 (Background) give access to CLUT[0..31]. Bitplanes 5 to 7 (overlay) give access to 7 CLUT entries. 
 The OverlayBPL4Fill bit is used to fill the bit 0 of the OverlayCLUTIndex, allowing selection of even or odd CLUT entries for the overlay:
-* OverlayBPL4Fill = 0 -> CLUT[18,20,22,24,26,28,30], CLUT[16] is transparent
-* OverlayBPL4Fill = 1 -> CLUT[19,21,23,25,27,29,31], CLUT[17] is transparent
+* OverlayBPL4Fill = 0 -> CLUT[18, 20, 22, 24, 26, 28, 30], CLUT[16] is transparent
+* OverlayBPL4Fill = 1 -> CLUT[19, 21, 23, 25, 27, 29, 31], CLUT[17] is transparent
 
 # Frame structure
 NTSC like video output.
