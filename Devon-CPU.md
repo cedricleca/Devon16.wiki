@@ -321,6 +321,147 @@ XREG, REG+, -REG
 * M = Mode : SSAVE, SLOAD, SSWAP
 * Stores, restores, swaps between Sn & Rn registers.
 
+### JMP/BRA, JSR/BSR
+
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>CND</th>
+    <th>CND</th>
+    <th>CND</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
+* M = Mode : 0 = Relative to R7 (BRA, BSR), 1 = Absolute (JMP, JSR)
+* CND = Condition: N=Negative, P=Strictly positive, Z=Zero
+* Syntax: `JMP.NP R3`
+
+### SHIFT (ASL, ASR, LSL, LSR, ROL, ROR)
+
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>M</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>RS</th>
+    <th>RS</th>
+    <th>RS</th>
+    <th>RD</th>
+    <th>RD</th>
+    <th>RD</th>
+  </tr>
+</table> 
+
+* M = Mode: ASR, LSL, LSR, ROL, ROR, ROXL, ROXR
+* AM = Addressing mode for the destination register: REG, XREG, +XREG, -XREG
+* RS = Source register
+* RD = Destination register
+* Syntax: `ASR R3, R5`
+
+### SHIFTI (same as SHIFT but with immediate addressing)
+
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>M</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+  </tr>
+</table> 
+
+* M = Mode: ASR, LSL, LSR, ROL, ROR, ROXL, ROXR
+* Reg = register t oshift
+* N = Number of shifts
+* Syntax: `ASRI #19, R5`
+
+### BOP (BCLR, BSET, BNOT, BTST, BCPY)
+
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>M</th>
+    <th>AM</th>
+    <th>AM</th>
+    <th>RS</th>
+    <th>RS</th>
+    <th>RS</th>
+    <th>RD</th>
+    <th>RD</th>
+    <th>RD</th>
+  </tr>
+</table> 
+
+* M = Mode: BCLR, BSET, BNOT, BTST, BCPY(Set the bit to the value of the Z bit of SR)
+* AM = Addressing mode for the destination register: REG, XREG, +XREG, -XREG
+* RS = Source register
+* RD = Destination register
+* Syntax: `BSET R3, R5`
+
+### BOPI (same as BOP but with immediate addressing)
+
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>M</th>
+    <th>M</th>
+    <th>M</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+    <th>N</th>
+  </tr>
+</table> 
+
+* M = Mode: BCLR, BSET, BNOT, BTST, BCPY(Set the bit to the value of the Z bit of SR)
+* Reg = register
+* N = Index of the bit
+* Syntax: `BTST #19, R5`
+
 ## spare 8 (opcode=3b) instructions
 
 ## spare 0 (opcode=8b) instructions
