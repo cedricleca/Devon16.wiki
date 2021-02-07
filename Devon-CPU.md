@@ -86,5 +86,62 @@ ITOF, FTOI, FOP instructions documented there are not supported in the current v
 </table> 
 
 # Addressing modes
+ <table style="width:100%">
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Syntax</th>
+    <th>Range</th>
+  </tr>
+  <tr>
+    <td>REG</td>
+    <td>Register</td>
+    <td>Rn</td>
+    <td>n [0..7]</td>
+  </tr>
+  <tr>
+    <td>XREG</td>
+    <td>Indirect Register</td>
+    <td>(Rn)</td>
+    <td>n [0..7]</td>
+  </tr>
+  <tr>
+    <td>XREGINC</td>
+    <td>Indirect Register with post-incrementation</td>
+    <td>(Rn)+</td>
+    <td>n [0..7]</td>
+  </tr>
+  <tr>
+    <td>XREGDEC</td>
+    <td>Indirect Register with pre-decrementation</td>
+    <td>-(Rn)</td>
+    <td>n [0..7], +1 clock cycle cost</td>
+  </tr>
+  <tr>
+    <td>IM4</td>
+    <td>Immediat 4bits</td>
+    <td>#!n</td>
+    <td>n [-8..+7]</td>
+  </tr>
+  <tr>
+    <td>IM20</td>
+    <td>Immediat 20bits</td>
+    <td>#n</td>
+    <td>n [-512k..+512k-1], 2 words instruction</td>
+  </tr>
+  <tr>
+    <td>XEA20.W</td>
+    <td>Absolute Memory Address. Word</td>
+    <td>$n</td>
+    <td>n [-512k..+512k-1], 2 words instrustion, 1 word operand</td>
+  </tr>
+  <tr>
+    <td>XEA20.L</td>
+    <td>Absolute Memory Address. Long Word (2 memory accesses)</td>
+    <td>$n</td>
+    <td>n [-512k..+512k-1], 2 words instrustion, 2 word operand</td>
+  </tr>
+</table> 
+
 # Instruction set
 # Vector Table, interruptions, exception
