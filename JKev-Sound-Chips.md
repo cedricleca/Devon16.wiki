@@ -6,7 +6,27 @@ JKev produces 2 channels of synth sound.
 Each channel has 2 oscillators (A & B) able to produce an 8 bits range waveform. 
 Oscillators can produce Square, Sawtooth, Triangle and Noise waveforms. 
 
-JKev_R_A_OSC0_WAVEAMPLITUDE, JKev_R_A_OSC1_WAVEAMPLITUDE
+* JKev_R_A_OSC0_WAVEAMPLITUDE
+* JKev_R_A_OSC1_WAVEAMPLITUDE
+* JKev_R_B_OSC0_WAVEAMPLITUDE
+* JKev_R_B_OSC1_WAVEAMPLITUDE
+* JKev_L_A_OSC0_WAVEAMPLITUDE
+* JKev_L_A_OSC1_WAVEAMPLITUDE
+* JKev_L_B_OSC0_WAVEAMPLITUDE
+* JKev_L_B_OSC1_WAVEAMPLITUDE
+
+ <table style="width:100%">
+  <tr>
+    <th>6b</th>
+    <th>2b</th>
+    <th>8b</th>
+  </tr>
+  <tr>
+    <td>Unused</td>
+    <td>Waveform (0=Square, 1=saw, 2=Triangle, 3=Noise)</td>
+    <td>Amplitude</td>
+  </tr>
+</table> 
 
 The output of Osc B is added to the PREMODOFF register, then the result is multiplied by the output of Osc A. 
 
