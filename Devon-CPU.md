@@ -222,6 +222,30 @@ IM4, IM20, XEA20.W, XEA20.L
   </tr>
 </table> 
 
+### MOVI
+
+IM8
+ <table style="width:100%">
+  <tr>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>OPC</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>Reg</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+    <th>OP</th>
+  </tr>
+</table> 
+
 REG, XREG, REG+, -REG
  <table style="width:100%">
   <tr>
