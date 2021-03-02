@@ -246,34 +246,9 @@ IM8
   </tr>
 </table> 
 
-REG, XREG, REG+, -REG
- <table style="width:100%">
-  <tr>
-    <th>OPC</th>
-    <th>OPC</th>
-    <th>OPC</th>
-    <th>OPC</th>
-    <th>OPC</th>
-    <th>DIR</th>
-    <th>Reg</th>
-    <th>Reg</th>
-    <th>Reg</th>
-    <th>AM</th>
-    <th>AM</th>
-    <th>AM</th>
-    <th>OP</th>
-    <th>OP</th>
-    <th>OP</th>
-    <th>W/L</th>
-  </tr>
-</table> 
-
 * OPC = opcode
-* DIR = direction (0 = To register, 1 = From register)
-* REG = register
-* AM = Addressing mode
-* OP = operand
-* W/L = Length (0 = Word, 1 = Long)
+* REG = destination register
+* OP = 8b operand [-128...127]
 
 ### MOVB
 
