@@ -1,4 +1,4 @@
-2 32bits Timers with interrupts. The timers will count down each main clock cycle and trig an interrupt when they reach zero. If the Loop bit is set, then the CurrentValue is automatically reloaded into the BaseValue.
+2 32bits Timers with interrupts. The timers will count down each main clock cycle and trig an interrupt when they reach zero. If the Loop bit is set, then the CurrentValue is automatically reloaded from the BaseValue.
 Each Timer can be paused and resumed. The current value is available for read & write at any time. 
 
 0x14000 TimersControl:
