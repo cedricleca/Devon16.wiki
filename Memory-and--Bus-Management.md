@@ -131,14 +131,18 @@ If a MTU has its Src or Dst channel accessing the GFX RAM, and its other channel
 
 # Memory Map Registers
 * 0x10000 : bit0=ExtraGFXRAM, bit1=ExtraCPURAM
-* 0x10001 : ROM Size
-* 0x10002 : Cartridge ROM Size (0 = not present)
+* 0x10001 : MMU_ROMSize_Hi
+* 0x10002 : MMU_ROMSize_Lo
+* 0x10003 : MMU_CartridgeSize_Hi
+* 0x10004 : MMU_CartridgeSize_Lo
 
 # Control Registers Mapping
 ## MMU Control Registers
 * 0x10000 : MMU_MemLayout
-* 0x10001 : MMU_ROMSize
-* 0x10002 : MMU_CartridgeSize
+* 0x10001 : MMU_ROMSize_Hi
+* 0x10002 : MMU_ROMSize_Lo
+* 0x10003 : MMU_CartridgeSize_Hi
+* 0x10004 : MMU_CartridgeSize_Lo
 
 ## JKev Control Registers
 * 0x11000: JKev_R_A_OSC0_OSCSTEP_HI        
